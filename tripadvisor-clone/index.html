@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripadvisor Clone - Plan your next trip</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="#" class="logo"><span class="logo-dot"></span>Tripadvisor</a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+        <label for="menu-toggle" class="menu-btn"><span></span><span></span><span></span></label>
+
+        <nav class="nav">
+            <a href="#destinations">Discover</a>
+            <a href="#things">Things to do</a>
+            <a href="#">Trips</a>
+            <a href="#review">Review</a>
+            <a href="#" class="btn btn-dark">Sign in</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Where to next?</h1>
+        <div class="tabs">
+            <a href="#" class="tab active">Search all</a>
+            <a href="#" class="tab">Hotels</a>
+            <a href="#" class="tab">Things to do</a>
+            <a href="#" class="tab">Restaurants</a>
+            <a href="#" class="tab">Flights</a>
+        </div>
+        <form class="search" onsubmit="return false">
+            <input type="text" placeholder="Places to go, things to do, hotels..." aria-label="Search">
+            <button class="btn btn-green" type="submit">Search</button>
+        </form>
+    </div>
+</section>
+
+<main class="container">
+
+    <section class="quick">
+        <a href="#" class="quick-card"><span>&#127976;</span><b>Hotels</b><small>Find the right stay</small></a>
+        <a href="#" class="quick-card"><span>&#127935;</span><b>Things to do</b><small>Tours and attractions</small></a>
+        <a href="#" class="quick-card"><span>&#127869;</span><b>Restaurants</b><small>Eat like a local</small></a>
+        <a href="#" class="quick-card"><span>&#9992;</span><b>Flights</b><small>Compare fares</small></a>
+    </section>
+
+    <section id="destinations" class="block">
+        <h2>Top destinations for your next trip</h2>
+        <p class="sub">Places travellers are loving right now.</p>
+        <div class="grid grid-4">
+            <a href="#" class="card">
+                <img src="images/d1.svg" alt="Pondicherry seafront">
+                <div class="card-body"><h3>Pondicherry</h3><p>Tamil Nadu, India</p></div>
+            </a>
+            <a href="#" class="card">
+                <img src="images/d2.svg" alt="Munnar tea hills">
+                <div class="card-body"><h3>Munnar</h3><p>Kerala, India</p></div>
+            </a>
+            <a href="#" class="card">
+                <img src="images/d3.svg" alt="Jaipur sunset">
+                <div class="card-body"><h3>Jaipur</h3><p>Rajasthan, India</p></div>
+            </a>
+            <a href="#" class="card">
+                <img src="images/d4.svg" alt="Bali beach">
+                <div class="card-body"><h3>Bali</h3><p>Indonesia</p></div>
+            </a>
+        </div>
+    </section>
+
+    <section id="things" class="block">
+        <h2>Top things to do</h2>
+        <p class="sub">Highly rated by travellers like you.</p>
+        <div class="grid grid-3">
+            <a href="#" class="card">
+                <img src="images/t1.svg" alt="Boat ride at sunset">
+                <div class="card-body">
+                    <h3>Sunset backwater cruise</h3>
+                    <div class="rate"><span class="bubbles" style="--r:4.5"></span><small>2,184 reviews</small></div>
+                    <p>From <b>Rs. 1,499</b> per person</p>
+                </div>
+            </a>
+            <a href="#" class="card">
+                <img src="images/t2.svg" alt="Heritage walk">
+                <div class="card-body">
+                    <h3>Old town heritage walk</h3>
+                    <div class="rate"><span class="bubbles" style="--r:4"></span><small>961 reviews</small></div>
+                    <p>From <b>Rs. 599</b> per person</p>
+                </div>
+            </a>
+            <a href="#" class="card">
+                <img src="images/t3.svg" alt="Street food tour">
+                <div class="card-body">
+                    <h3>Street food evening tour</h3>
+                    <div class="rate"><span class="bubbles" style="--r:5"></span><small>3,402 reviews</small></div>
+                    <p>From <b>Rs. 899</b> per person</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="review" class="banner">
+        <div>
+            <h2>Share your travel experience</h2>
+            <p>Write a review and help millions of travellers plan better trips.</p>
+        </div>
+        <a href="#" class="btn btn-green">Write a review</a>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div>
+            <h4>About</h4>
+            <a href="#">About us</a><a href="#">Careers</a><a href="#">Press</a>
+        </div>
+        <div>
+            <h4>Explore</h4>
+            <a href="#">Write a review</a><a href="#">Add a place</a><a href="#">Travel stories</a>
+        </div>
+        <div>
+            <h4>Help</h4>
+            <a href="#">Contact us</a><a href="#">Help centre</a><a href="#">Privacy</a>
+        </div>
+        <div>
+            <h4>Get the app</h4>
+            <a href="#">Android</a><a href="#">iOS</a>
+        </div>
+    </div>
+    <p class="copy">A learning project. Not affiliated with Tripadvisor.</p>
+</footer>
+
+</body>
+</html>
